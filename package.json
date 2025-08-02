@@ -1,0 +1,20 @@
+{
+  "name": "hyperswarm_p2p_chat",
+  "version": "1.0.0",
+  "description": "Chat app based on the Hyperswarm protocol with end to end noise encryption",
+  "license": "ISC",
+  "author": "Omokorede Adeyeye",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "hyperswarm": "^4.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
